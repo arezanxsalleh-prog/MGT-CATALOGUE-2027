@@ -914,21 +914,21 @@
     "file": "Handheld/cmjssthhs000304l8ba3pbuhk.webp",
     "name": "DRAGON WAND",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Handheld",
     "file": "Handheld/cmjssv4x8000104leclq8ardp.webp",
     "name": "KIPAS FOUNTAIN",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Handheld",
     "file": "Handheld/cmjssvsbh000704l16mzoe8ck.webp",
     "name": "MAGIC FOUNTAIN",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Handheld",
@@ -941,7 +941,7 @@
     "category": "Handheld",
     "file": "Handheld/cmjssww15000n04l5740fbcrn.webp",
     "name": "SUNSET BESAR 5 WARNA",
-    "price": 0,
+    "price": 27,
     "stock": true
   },
   {
@@ -955,35 +955,35 @@
     "category": "Handheld",
     "file": "Handheld/cmjssxqkw000804jv64zkb3n2.webp",
     "name": "ASAP",
-    "price": 0,
+    "price": 10,
     "stock": true
   },
   {
     "category": "Handheld",
     "file": "Handheld/cmjssy61t000l04jr8obhcp1y.webp",
     "name": "SUNSET 4 COLOUR",
-    "price": 0,
+    "price": 35,
     "stock": true
   },
   {
     "category": "Handheld",
     "file": "Handheld/cmjssymh9000904jvcmc67q84.webp",
     "name": "7' INCH BESI",
-    "price": 0,
+    "price": 35,
     "stock": true
   },
   {
     "category": "Handheld",
     "file": "Handheld/cmjssz41d000r04jreygtcgaj.webp",
     "name": "14' INCH BESI",
-    "price": 0,
+    "price": 45,
     "stock": true
   },
   {
     "category": "Handheld",
     "file": "Handheld/cmjsszmnj000t04l58gdh31jl.webp",
     "name": "18' INCH BESI",
-    "price": 0,
+    "price": 45,
     "stock": true
   },
   {
@@ -991,28 +991,28 @@
     "file": "Handheld/cmjsszzgy000c04jv8fc73w8t.webp",
     "name": "MAGIC STICK 1 MINUTE",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Handheld",
     "file": "Handheld/cmjst0c7d000f04la6z9lgmeo.webp",
     "name": "JING GU BANG",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Handheld",
     "file": "Handheld/cmv81apki000102qegr8r0was.webp",
     "name": "SNOW WATERFALL",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Handheld",
     "file": "Handheld/cmv81cgt7000007ld269dfdpg.webp",
     "name": "'LIDI' SUNSET TRADISIONAL",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Magic Stick",
@@ -1073,79 +1073,79 @@
   {
     "category": "Pili Crackers",
     "file": "Pili Crackers/B034_94.webp",
-    "name": "B034_94",
-    "price": 0,
+    "name": "CILI PADI",
+    "price": 5,
     "stock": true
   },
   {
     "category": "Pili Crackers",
     "file": "Pili Crackers/B035_95.webp",
-    "name": "B035_95",
-    "price": 0,
+    "name": "NAGA KECIL",
+    "price": 25,
     "stock": true
   },
   {
     "category": "Pili Crackers",
     "file": "Pili Crackers/B036_96.webp",
-    "name": "B036_96",
-    "price": 0,
+    "name": "NAGA BESAR",
+    "price": 35,
     "stock": true
   },
   {
     "category": "Pili Crackers",
     "file": "Pili Crackers/B090_99.webp",
-    "name": "B090_99",
+    "name": "NAGA 3 MINUTE BESAR",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Pili Crackers",
     "file": "Pili Crackers/B137_97.webp",
-    "name": "B137_97",
+    "name": "3 METER MAGIC PILI",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Pili Crackers",
     "file": "Pili Crackers/cmjwwkw4m000h04k35iblf568.webp",
-    "name": "cmjwwkw4m000h04k35iblf568",
-    "price": 0,
+    "name": "NAGA 3 MINUTE",
+    "price": 17,
     "stock": true
   },
   {
     "category": "PopPop",
     "file": "PopPop/cmjssrknl000504l1bq3eci9c.webp",
-    "name": "cmjssrknl000504l1bq3eci9c",
-    "price": 0,
+    "name": "POP POP",
+    "price": 35,
     "stock": true
   },
   {
     "category": "PopPop",
     "file": "PopPop/cmjsss3kt000d04la26j7dmje.webp",
-    "name": "cmjsss3kt000d04la26j7dmje",
+    "name": "POP POP BOTTLE",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "PopPop",
     "file": "PopPop/cmjssseis000404jy3sfae7f3.webp",
-    "name": "cmjssseis000404jy3sfae7f3",
-    "price": 0,
+    "name": "POP POP GIANT",
+    "price": 50,
     "stock": true
   },
   {
     "category": "PopPop",
     "file": "PopPop/cmjsssr4t000h04jrdtyubmh8.webp",
-    "name": "cmjsssr4t000h04jrdtyubmh8",
-    "price": 0,
+    "name": "MANCIS POP POP",
+    "price": 45,
     "stock": true
   },
   {
     "category": "PopPop",
     "file": "PopPop/cmv81f37i000102nubth44mlr.webp",
-    "name": "cmv81f37i000102nubth44mlr",
+    "name": "POP POP BESAR",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Rocket",
@@ -1332,29 +1332,29 @@
   {
     "category": "Snap Pops",
     "file": "Snap Pops/cmjstg7ta000104jl840h90ab.webp",
-    "name": "cmjstg7ta000104jl840h90ab",
-    "price": 0,
+    "name": "MANCIS",
+    "price": 25,
     "stock": true
   },
   {
     "category": "Snap Pops",
     "file": "Snap Pops/cmjstgp9a000004l5a4tmfqfe.webp",
-    "name": "cmjstgp9a000004l5a4tmfqfe",
-    "price": 0,
+    "name": "DOUBLE SHOOT MANCIS",
+    "price": 35,
     "stock": true
   },
   {
     "category": "Snap Pops",
     "file": "Snap Pops/cmjsth5rg000204jl7qb4ak4p.webp",
-    "name": "cmjsth5rg000204jl7qb4ak4p",
-    "price": 0,
+    "name": "SMOKE MANCIS",
+    "price": 30,
     "stock": true
   },
   {
     "category": "Snap Pops",
     "file": "Snap Pops/cmjsthjfb000404l539lc56xx.webp",
-    "name": "cmjsthjfb000404l539lc56xx",
-    "price": 0,
+    "name": "DRAGON SCALE BOOM",
+    "price": 25,
     "stock": true
   },
   {
