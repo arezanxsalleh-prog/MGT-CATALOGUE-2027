@@ -1017,58 +1017,58 @@
   {
     "category": "Magic Stick",
     "file": "Magic Stick/cmjst0qdc000704l8hbz6digd.webp",
-    "name": "cmjst0qdc000704l8hbz6digd",
+    "name": "240 SHOT MACHINE GUN",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Magic Stick",
     "file": "Magic Stick/cmjst1ub5000804l17rigecdk.webp",
-    "name": "cmjst1ub5000804l17rigecdk",
+    "name": "1088 BLUE OCEAN MACHINE GUN",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Magic Stick",
     "file": "Magic Stick/cmjst2mm0000904l8d86272hu.webp",
-    "name": "cmjst2mm0000904l8d86272hu",
+    "name": "RAINBOW WALL",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Magic Stick",
     "file": "Magic Stick/cmjswgdfk000004l231xz2pd3.webp",
-    "name": "cmjswgdfk000004l231xz2pd3",
-    "price": 0,
+    "name": "SPECIAL 15 DAS MAGIC BOX",
+    "price": 20,
     "stock": true
   },
   {
     "category": "Magic Stick",
     "file": "Magic Stick/cmjswh66j000104l8b7m1e4tl.webp",
-    "name": "cmjswh66j000104l8b7m1e4tl",
-    "price": 0,
+    "name": "SPECIAL 20 DAS MAGIC BOX",
+    "price": 25,
     "stock": true
   },
   {
     "category": "Magic Stick",
     "file": "Magic Stick/cmjswi0xn000004juh11eh617.webp",
-    "name": "cmjswi0xn000004juh11eh617",
-    "price": 0,
+    "name": "SPECIAL 30 DAS MAGIC BOX",
+    "price": 30,
     "stock": true
   },
   {
     "category": "Magic Stick",
     "file": "Magic Stick/cmjswik12000104ih5gm30e3l.webp",
-    "name": "cmjswik12000104ih5gm30e3l",
-    "price": 0,
+    "name": "SPECIAL 10 DAS PILI RAIN BOX",
+    "price": 25,
     "stock": true
   },
   {
     "category": "Magic Stick",
     "file": "Magic Stick/cmvtm4dnx001708jqe1oo4cej.webp",
-    "name": "cmvtm4dnx001708jqe1oo4cej",
+    "name": "1688 GOLDEN WATERFALL MACHINE GUN",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Pili Crackers",
@@ -1150,107 +1150,107 @@
   {
     "category": "Rocket",
     "file": "Rocket/cmjstkpkl000004l58xplhkew.webp",
-    "name": "cmjstkpkl000004l58xplhkew",
-    "price": 0,
+    "name": "THUNDER CLAP",
+    "price": 35,
     "stock": true
   },
   {
     "category": "Rocket",
     "file": "Rocket/cmjstl05x000004l890nu2kyy.webp",
-    "name": "cmjstl05x000004l890nu2kyy",
-    "price": 0,
+    "name": "THUNDER CLAP BESAR",
+    "price": 40,
     "stock": true
   },
   {
     "category": "Rocket",
     "file": "Rocket/cmjstlbv9000004ky2cbcfd2x.webp",
-    "name": "cmjstlbv9000004ky2cbcfd2x",
-    "price": 0,
+    "name": "MOON TRAVEL",
+    "price": 30,
     "stock": true
   },
   {
     "category": "Rocket",
     "file": "Rocket/cmjstloro000004jm37ry6vno.webp",
-    "name": "cmjstloro000004jm37ry6vno",
-    "price": 0,
+    "name": "ROCKET 1.0'+1.2'",
+    "price": 35,
     "stock": true
   },
   {
     "category": "Rocket",
     "file": "Rocket/cmjstmfcp000304l8hcalc94p.webp",
-    "name": "cmjstmfcp000304l8hcalc94p",
+    "name": "WOLF ROCKET",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Single Shot",
     "file": "Single Shot/B012_104.webp",
-    "name": "B012_104",
-    "price": 0,
+    "name": "BANANA KECIL",
+    "price": 17,
     "stock": true
   },
   {
     "category": "Single Shot",
     "file": "Single Shot/B022_103.webp",
-    "name": "B022_103",
+    "name": "THUNDER KING",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Single Shot",
     "file": "Single Shot/B097_112.webp",
-    "name": "B097_112",
+    "name": "1 SHOT 4 BUNGA BANANA",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Single Shot",
     "file": "Single Shot/B099_105.webp",
-    "name": "B099_105",
-    "price": 0,
+    "name": "DOUBLE SHOOT BANANA BESAR 1.2",
+    "price": 35,
     "stock": true
   },
   {
     "category": "Single Shot",
     "file": "Single Shot/B124_110.webp",
-    "name": "B124_110",
+    "name": "THUNDER DOUBLE SHOOT BESAR",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Single Shot",
     "file": "Single Shot/B125_111.webp",
-    "name": "B125_111",
+    "name": "FLOWER DOUBLE SHOOT BESAR",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Single Shot",
     "file": "Single Shot/B158_113 (1).webp",
-    "name": "B158_113 (1)",
-    "price": 0,
+    "name": "DOUBLE SHOOT BANANA BESAR 1.7",
+    "price": 50,
     "stock": true
   },
   {
     "category": "Single Shot",
     "file": "Single Shot/B158_113.webp",
-    "name": "B158_113",
-    "price": 0,
+    "name": "8 SHOOT ROMA CANDLE",
+    "price": 30,
     "stock": true
   },
   {
     "category": "Single Shot",
     "file": "Single Shot/B175_107.webp",
-    "name": "B175_107",
+    "name": "DRAGON BALL 1.75",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Single Shot",
     "file": "Single Shot/Screenshot 2026-01-06 at 04.36.30.webp",
-    "name": "Screenshot 2026-01-06 at 04.36.30",
+    "name": "HOWLING BANANA",
     "price": 0,
-    "stock": true
+    "stock": false
   },
   {
     "category": "Sky Show",
