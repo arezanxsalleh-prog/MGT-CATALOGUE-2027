@@ -1179,8 +1179,8 @@
     "category": "Rocket",
     "file": "Rocket/cmjstmfcp000304l8hcalc94p.webp",
     "name": "WOLF ROCKET",
-    "price": 0,
-    "stock": false
+    "price": 35,
+    "stock": true
   },
   {
     "category": "Single Shot",
@@ -1242,15 +1242,15 @@
     "category": "Single Shot",
     "file": "Single Shot/B175_107.webp",
     "name": "DRAGON BALL 1.75",
-    "price": 0,
-    "stock": false
+    "price": 55,
+    "stock": true
   },
   {
     "category": "Single Shot",
     "file": "Single Shot/Screenshot 2026-01-06 at 04.36.30.webp",
     "name": "HOWLING BANANA",
-    "price": 0,
-    "stock": false
+    "price": 35,
+    "stock": true
   },
   {
     "category": "Sky Show",
